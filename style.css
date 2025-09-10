@@ -1,0 +1,75 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	max-width: 1920px;
+	padding: 0 15px;
+	margin: 0 auto;
+	background-color: black;
+}
+
+.main-heading,
+.header-links a,
+.about-dota,
+.dota-paragraph,
+.contacts a {
+	text-decoration: none;
+	color: white;
+	font-family: 'Trebuchet MS';
+}
+
+.header-links {
+	padding-bottom: 15px;
+}
+
+.main-heading {
+	padding: 10px;
+	text-align: center;
+}
+
+.header-links {
+	text-align: center;
+	padding-left: 0;
+	padding-top: 10px;
+}
+
+.header-links li {
+	display: inline-block;
+	margin-right: 40px;
+}
+
+.main-section {
+	padding-top: 15px;
+	max-width: 1920px;
+	height: 1080px;
+	background-color: #333;
+}
+
+.about-dota,
+.dota-paragraph {
+	text-align: center;
+}
+
+.dota-paragraph {
+	font-size: 17px;
+	padding: 10px 10px;
+}
+
+.panoram-img {
+	width: 1520px;
+	height: 800px;
+}
+
+.footer {
+	background-color: #333;
+	height: 50px;
+}
+
+.contacts,
+.rights {
+	color: white;
+	font-family: 'Trebuchet MS';
+	text-align: center;
+}
